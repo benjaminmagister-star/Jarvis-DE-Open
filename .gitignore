@@ -1,0 +1,55 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+.git
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Downloaded by the build (see app/build.gradle.kts)
+app/libs/*.aar
+app/libs/*.part
+
+# Signing keys: never commit these
+*.jks
+*.keystore
+
+# Optional native engine and models for RealEngineTest (see test-native/README.md)
+/test-native/*
+!/test-native/README.md
+!/test-native/wake-phrase/
+!/test-native/wake-phrase/*.kt
+
+# JVM crash logs
+hs_err_pid*.log
+
+# Native server executables compiled by scripts/build-llama-android.sh
+/app/src/main/jniLibs/*/libllama_server.so
+
+# Nur Quellcode, keine persönlichen oder generierten Dateien
+**/.env
+**/.env.*
+**/google-services.json
+**/key.properties
+**/keystore.properties
+**/secrets.properties
+*.p12
+*.pfx
+*.key
+*.pem
+*.onnx
+*.gguf
+*.wav
+*.mp3
+*.zip
+*.log
+*.db
+*.sqlite
+*.bundle

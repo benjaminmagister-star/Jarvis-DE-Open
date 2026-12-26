@@ -1,0 +1,15 @@
+<resources>
+    <color name="bg">#050B13</color>
+    <color name="surface">#0A1825</color>
+    <color name="surface_high">#102638</color>
+    <color name="stroke">#21465C</color>
+    <color name="accent">#56DFFF</color>
+    <color name="on_accent">#04131C</color>
+    <color name="accent_dim">#6656DFFF</color>
+    <color name="accent_faint">#1F56DFFF</color>
+    <color name="text">#E6F5FF</color>
+    <color name="text_dim">#9BB8CA</color>
+    <color name="ok">#5FBF7F</color>
+    <color name="warn">#D9A44A</color>
+    <color name="danger">#E5534B</color>
+</resources>
